@@ -1,15 +1,18 @@
+
+name: Quarto Publish
+
 on:
   workflow_dispatch:
   push:
-    branches: main
-
-name: Quarto Publish
+    branches: [main]
 
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
+
     permissions:
       contents: write
+
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -27,7 +30,10 @@ jobs:
         with:
           cache-version: 1
 
-      - name: Render and Publish
+      - name: Render website
+        run: quarto render
+
+      - name: Publish website
         uses: quarto-dev/quarto-actions/publish@v2
         with:
           target: gh-pages
