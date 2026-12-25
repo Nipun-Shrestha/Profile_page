@@ -57,15 +57,11 @@ google-analytics:
   cookie-consent: true
   anonymize-ip: true
 
-execute:
-  freeze: true
-
 format:
   html:
-    theme: 
-      cosmo
-      styles.css
-      mainfont:Nunito Sans
+    theme: cosmo
+    css: styles.css
+    mainfont: "Nunito Sans"
     include-in-header:
       - text: |
           <meta name="google-site-verification" content="2yr2KIypX7Kvr8Hn1g1YojGA6ZipA8o6h-3daP-uNGQ" />
