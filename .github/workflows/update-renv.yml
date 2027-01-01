@@ -33,7 +33,8 @@ jobs:
               "bit",
               "bit64",
               "data.table",
-              "digest"
+              "digest",
+              "wk"
             ))
             renv::snapshot(prompt = FALSE)
           '
