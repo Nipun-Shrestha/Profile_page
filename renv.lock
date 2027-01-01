@@ -217,7 +217,7 @@
     },
     "bit64": {
       "Package": "bit64",
-      "Version": "4.0.5",
+      "Version": "4.8.6",
       "Source": "Repository",
       "Repository": "CRAN",
       "Requirements": [
@@ -226,8 +226,7 @@
         "methods",
         "stats",
         "utils"
-      ],
-      "Hash": "9fe98599ca456d6552421db0d6772d8f"
+      ]
     },
     "blob": {
       "Package": "blob",
@@ -431,14 +430,13 @@
     },
     "data.table": {
       "Package": "data.table",
-      "Version": "1.15.4",
+      "Version": "1.18.6.1",
       "Source": "Repository",
       "Repository": "CRAN",
       "Requirements": [
         "R",
         "methods"
-      ],
-      "Hash": "8ee9ac56ef633d0c7cab8b2ca87d683e"
+      ]
     },
     "dbplyr": {
       "Package": "dbplyr",
@@ -470,14 +468,13 @@
     },
     "digest": {
       "Package": "digest",
-      "Version": "0.6.37",
+      "Version": "0.6.39",
       "Source": "Repository",
       "Repository": "CRAN",
       "Requirements": [
         "R",
         "utils"
-      ],
-      "Hash": "698ece7ba5a4fa4559e3d537e7ec3d31"
+      ]
     },
     "dplyr": {
       "Package": "dplyr",
