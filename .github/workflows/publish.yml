@@ -45,7 +45,7 @@ jobs:
             libgeos-dev \
             libproj-dev \
             libudunits2-dev \
-            libsqlite3-dev
+            libsqlite3-dev \
             libgit2-dev \
             libmagick++-dev
 
