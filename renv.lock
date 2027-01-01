@@ -2022,13 +2022,12 @@
     },
     "wk": {
       "Package": "wk",
-      "Version": "0.9.1",
+      "Version": "0.9.5",
       "Source": "Repository",
       "Repository": "CRAN",
       "Requirements": [
         "R"
-      ],
-      "Hash": "5d4545e140e36476f35f20d0ca87963e"
+      ]
     },
     "xfun": {
       "Package": "xfun",
