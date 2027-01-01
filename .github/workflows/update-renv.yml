@@ -38,6 +38,10 @@ jobs:
             renv::snapshot(prompt = FALSE)
           '
 
+      - name: Update systemfonts
+        run: |
+          Rscript -e 'install.packages("systemfonts", repos = "https://cloud.r-project.org")'
+          
       - name: Commit updated renv.lock
         run: |
           git config user.name "github-actions[bot]"
