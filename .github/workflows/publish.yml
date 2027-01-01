@@ -45,9 +45,9 @@ jobs:
             libgeos-dev \
             libproj-dev \
             libudunits2-dev \
-            libsqlite3-dev
+            libsqlite3-dev  \
             libgit2-dev \
-            libmagick++-dev
+            libmagick++-dev \
 
       - name: Install R Dependencies
         uses: r-lib/actions/setup-renv@v2
