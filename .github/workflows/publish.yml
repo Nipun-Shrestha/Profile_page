@@ -48,6 +48,14 @@ jobs:
             libsqlite3-dev  \
             libgit2-dev \
             libmagick++-dev \
+            libfontconfig1-dev \
+            libfreetype6-dev \
+            libharfbuzz-dev \
+            libfribidi-dev \
+            libpng-dev \
+            libtiff5-dev \
+            libjpeg-dev \
+            pkg-config
 
       - name: Install R Dependencies
         uses: r-lib/actions/setup-renv@v2
