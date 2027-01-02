@@ -50,7 +50,7 @@ library (readxl)
 #### Loading Data
 
 ```{r data, warning = FALSE, message = FALSE}
-Icomp <- read_excel("~/GitHub/Profile/Icomp.xlsx")
+Icomp <- read_excel("Icomp.xlsx")
 ```
 :::
 
