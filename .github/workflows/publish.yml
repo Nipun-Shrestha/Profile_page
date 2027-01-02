@@ -65,6 +65,22 @@ jobs:
         with:
           cache-version: 1
 
+      - name: Install network meta-analysis dependencies
+        env:
+          RENV_CONFIG_REPOS_OVERRIDE: https://packagemanager.posit.co/cran/__linux__/resolute/latest
+        run: |
+          Rscript -e '
+            if (!requireNamespace("BiocManager", quietly = TRUE)) {
+              install.packages("BiocManager")
+            }
+            BiocManager::install("Rhdf5lib", ask = FALSE, update = FALSE)
+            install.packages("netmeta")
+            if (!requireNamespace("remotes", quietly = TRUE)) {
+              install.packages("remotes")
+            }
+            remotes::install_github("MathiasHarrer/dmetar", upgrade = "never")
+          '
+
       - name: Render website
         run: quarto render
 

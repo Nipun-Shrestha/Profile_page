@@ -244,12 +244,8 @@ we use the TherapyFormats data. This data set is modeled after a real network me
 #### Loading Packages
 
 ```{r libr, warning = FALSE, message = FALSE}
-install.packages ("netmeta")
 library (netmeta)
-if (!require("remotes")) {
-  install.packages("remotes")
-}
-remotes::install_github("MathiasHarrer/dmetar")
+library(dmetar)
 ```
 
 #### Loading Data
