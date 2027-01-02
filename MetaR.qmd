@@ -170,7 +170,7 @@ library (readxl)
 Loading data
 
 ```{r data1, warning = FALSE, message = FALSE}
-df<- read_xlsx("~/GitHub/Profile/Subgroup.xlsx")
+df<- read_xlsx("Subgroup.xlsx")
 ```
 :::
 
