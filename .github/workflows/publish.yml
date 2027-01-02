@@ -25,6 +25,12 @@ jobs:
         with:
           r-version: '4.5.3'
 
+      - name: Install renv
+        run: Rscript -e 'install.packages("renv")'
+
+      - name: Restore R packages
+        run: Rscript -e 'renv::restore(prompt = FALSE)'
+
       - name: Install System Dependencies
         run: |
           sudo apt-get update
