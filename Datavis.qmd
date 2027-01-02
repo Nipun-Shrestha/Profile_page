@@ -55,7 +55,7 @@ library("gifski")
 #### Loading Data
 
 ```{r dat, warning = FALSE, message = FALSE}
-load("~/GitHub/Profile/GBD.Rdata")
+load("GBD.Rdata")
 dat1 <- dat1 %>% dplyr::filter(measure =="DALYs (Disability-Adjusted Life Years)") 
 ```
 :::
@@ -108,8 +108,8 @@ library (tidyverse)
 
 #Loading datasets
 
-data <- st_read("~/GitHub/Profile/districts.shp")
-medical_doc <- read.csv("~/GitHub/Profile/medical_doc.csv")
+data <- st_read("districts.shp")
+medical_doc <- read.csv("medical_doc.csv")
 
 #Preparing dataset
 
