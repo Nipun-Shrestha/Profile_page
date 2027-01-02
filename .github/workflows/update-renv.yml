@@ -29,11 +29,18 @@ jobs:
         run: |
           Rscript -e '
             install.packages("renv")
+            if (!requireNamespace("BiocManager", quietly = TRUE)) {
+              install.packages("BiocManager")
+            }
+            BiocManager::install("Rhdf5lib", ask = FALSE, update = FALSE)
             renv::install(c(
               "bit",
               "bit64",
               "data.table",
-              "digest"
+              "digest",
+              "netmeta",
+              "remotes",
+              "MathiasHarrer/dmetar"
             ))
             renv::snapshot(prompt = FALSE)
           '
